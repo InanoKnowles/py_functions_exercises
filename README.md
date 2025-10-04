@@ -48,3 +48,5 @@ def say_hello(name_string: str):
     return f"Hello, {name_string}!"
 ```
 
+How to run your test(MAC):
+python3 -m unittest discover -s tests
